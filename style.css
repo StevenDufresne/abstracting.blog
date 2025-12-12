@@ -1,0 +1,22 @@
+/*
+Theme Name: Abstracting.blog
+Theme URI: https://abstracting.blog
+Author: Abstracting.blog
+Author URI: https://abstracting.blog
+Description: A blog theme for abstracting.blog
+Requires at least: 6.0
+Tested up to: 6.8
+Requires PHP: 8.0
+Version: 1.0.0
+License: GNU General Public License v2 or later
+Text Domain: abstracting.blog
+*/
+
+/*
+* Control the hover stylings of outline block style.
+*/
+.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-background):hover {
+	background-color: var(--wp--preset--color--tertiary);
+	border-color: var(--wp--preset--color--tertiary);
+	color: var(--wp--preset--color--base);
+}
